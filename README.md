@@ -1,2 +1,2 @@
 # House-Price-Prediction
-Machine Learning project to predict house prices using California Housing Dataset and Linear Regression.
+Machine Learning project for predicting California house prices using Linear Regression, Scaled Linear Regression, and Random Forest Regression with Python and Scikit-learn.
